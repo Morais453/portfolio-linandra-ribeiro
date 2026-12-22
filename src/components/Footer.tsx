@@ -11,7 +11,7 @@ export const Footer: React.FC = () => {
         <div>
           <p className="text-sm font-bold text-white">{portfolioConfig.profile.name}</p>
           <p className="mt-1 text-xs text-slate-400">
-            Medicina Veterinária &amp; Brownies Artesanais • Todos os direitos reservados © {currentYear}
+            Brownies Artesanais • Todos os direitos reservados © {currentYear}
           </p>
         </div>
 

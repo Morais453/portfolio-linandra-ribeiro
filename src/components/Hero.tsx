@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, MessageCircle, Stethoscope, Cookie, ShieldCheck } from 'lucide-react';
+import { ArrowRight, MessageCircle, Cookie, ShieldCheck } from 'lucide-react';
 import { portfolioConfig } from '../config/portfolio';
 import { buildSafeWhatsAppUrl } from '../utils/security';
 
@@ -20,13 +20,9 @@ export const Hero: React.FC = () => {
           {/* Texto Principal */}
           <div className="lg:col-span-7">
             <div className="mb-5 inline-flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-800 ring-1 ring-inset ring-teal-200">
-                <Stethoscope className="h-3.5 w-3.5" aria-hidden="true" />
-                Medicina Veterinária
-              </span>
               <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-800 ring-1 ring-inset ring-amber-200">
                 <Cookie className="h-3.5 w-3.5" aria-hidden="true" />
-                Brownies &amp; Doces Artesanais
+                Brownies Artesanais
               </span>
             </div>
 
@@ -45,10 +41,10 @@ export const Hero: React.FC = () => {
             {/* Botões de Ação */}
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
               <a
-                href="#servicos"
+                href="#brownies"
                 className="inline-flex items-center justify-center gap-2 rounded-xl bg-teal-700 px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-teal-800 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:ring-offset-2"
               >
-                Conhecer Serviços
+                Ver Cardápio
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </a>
 

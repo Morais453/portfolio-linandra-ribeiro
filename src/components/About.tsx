@@ -9,12 +9,12 @@ export const About: React.FC = () => {
     {
       icon: HeartHandshake,
       title: 'Atendimento Humanizado',
-      desc: 'Escuta atenta e transparência em cada orientação veterinária ou encomenda artesanal.',
+      desc: 'Escuta atenta e transparência em cada encomenda, do pedido à entrega.',
     },
     {
       icon: ShieldCheck,
       title: 'Higiene e Segurança',
-      desc: 'Boas práticas rigorosas tanto no cuidado animal quanto na manipulação de alimentos.',
+      desc: 'Boas práticas rigorosas na manipulação, armazenamento e embalagem dos alimentos.',
     },
     {
       icon: Sparkles,

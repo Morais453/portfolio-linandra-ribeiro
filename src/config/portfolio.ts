@@ -20,84 +20,24 @@ export const portfolioConfig: PortfolioConfig = {
     // Para usar uma foto real, coloque a imagem em /public/foto-linandra.jpg
     // e altere photoUrl para '/foto-linandra.jpg'. Deixe '' para exibir o avatar com iniciais.
     photoUrl: '',
-    role: 'Medicina Veterinária & Confeitaria Artesanal',
-    tagline: 'Cuidado técnico e humanizado para a saúde animal, aliado à qualidade artesanal em brownies e doces sob encomenda.',
+    role: 'Brownies Artesanais',
+    tagline: 'Brownies com casquinha crocante, interior macio e chocolate intenso, preparados sob encomenda.',
     shortBio:
-      'Atuação autônoma pautada em responsabilidade, higiene rigorosa, pontualidade e atendimento próximo — seja cuidando do bem-estar do seu pet ou adoçando seus momentos especiais.',
+      'Produção artesanal pautada em ingredientes selecionados, higiene rigorosa, pontualidade e atendimento próximo para adoçar seus momentos especiais.',
     aboutParagraphs: [
-      'Sou Linandra Ribeiro, profissional dedicada a duas frentes que exigem o mesmo nível de rigor, carinho e compromisso: a Medicina Veterinária e a produção artesanal de brownies e doces.',
-      'Na área veterinária, foco em prevenção, bem-estar animal, manejo humanizado e orientação clara aos tutores, aplicando boas práticas clínicas e atualização constante.',
-      'Na confeitaria artesanal, produzo brownies e doces selecionados com ingredientes de alta qualidade, controle rigoroso de higiene e entrega organizada para pedidos individuais, kits presenteáveis e eventos.',
+      'Sou Linandra Ribeiro e preparo brownies artesanais com sabor intenso de chocolate, textura macia e casquinha crocante.',
+      'Cada pedido recebe atenção aos detalhes, desde a seleção dos ingredientes até a montagem e embalagem, garantindo uma experiência especial para consumo próprio, presentes e eventos.',
+      'Os pedidos são organizados sob encomenda, com opções tradicionais, recheados, caixas presenteáveis e porções para diferentes ocasiões.',
     ],
     highlights: [
       { label: 'Atendimento', value: 'Ágil e Humanizado' },
-      { label: 'Frentes de Atuação', value: '2 Áreas Dedicadas' },
+      { label: 'Especialidade', value: 'Brownies Artesanais' },
       { label: 'Compromisso', value: 'Qualidade & Segurança' },
     ],
   },
 
-  vet: {
-    title: 'Medicina Veterinária',
-    subtitle:
-      'Serviços voltados à saúde, prevenção, orientação de tutores e bem-estar de pequenos animais, com foco em atendimento ético e personalizado.',
-    badge: 'Saúde & Bem-Estar Animal',
-    competencies: [
-      'Avaliação clínica e acompanhamento preventivo',
-      'Manejo de baixo estresse (Cat & Dog Friendly)',
-      'Orientação nutricional e protocolos vacinais',
-      'Cuidados pós-operatórios e administração de medicações',
-      'Educação de tutores sobre saúde preventiva',
-    ],
-    technologies: [
-      'Prontuário Digital Organizado',
-      'Protocolos de Biossegurança',
-      'Acompanhamento Pós-Atendimento via WhatsApp',
-      'Triagem Preventiva Estruturada',
-    ],
-    services: [
-      {
-        id: 'vet-orientacao',
-        title: 'Orientação e Acompanhamento Preventivo',
-        description:
-          'Suporte técnico para tutores sobre calendário vacinal, vermifugação, controle de ectoparasitas, rotina de cuidados e enriquecimento ambiental.',
-        tags: ['Prevenção', 'Cães e Gatos', 'Personalizado'],
-        whatsappMessage:
-          'Olá Linandra! Vim pelo seu portfólio e gostaria de saber mais sobre orientação e acompanhamento preventivo veterinário.',
-      },
-      {
-        id: 'vet-cuidados',
-        title: 'Cuidados Especiais e Pós-Operatório',
-        description:
-          'Auxílio técnico em curativos, administração segura de medicamentos prescritos e monitoramento de pets em recuperação no conforto do lar.',
-        tags: ['Domiciliar', 'Manejo Seguro', 'Recuperação'],
-        whatsappMessage:
-          'Olá Linandra! Gostaria de informações sobre cuidados especiais e acompanhamento pós-operatório para o meu pet.',
-      },
-      {
-        id: 'vet-nutricao',
-        title: 'Manejo Nutricional e Rotina Saudável',
-        description:
-          'Orientações práticas sobre adaptação alimentar, controle de peso e escolhas adequadas para cada fase da vida do animal (filhote, adulto ou sênior).',
-        tags: ['Bem-Estar', 'Fases da Vida', 'Saúde'],
-        whatsappMessage:
-          'Olá Linandra! Tenho interesse em orientações de manejo nutricional e rotina saudável para o meu pet.',
-      },
-      {
-        id: 'vet-personalizado',
-        title: 'Atendimento e Projetos Personalizados',
-        description:
-          'Consultorias pontuais, apoio técnico em eventos pet, feiras de adoção ou demandas específicas sob consulta prévia.',
-        tags: ['Sob Consulta', 'Projetos Pet', 'Flexível'],
-        whatsappMessage:
-          'Olá Linandra! Gostaria de conversar sobre um serviço personalizado na área de Medicina Veterinária.',
-      },
-    ],
-    customServiceNote:
-      'Precisa de uma demanda específica na área veterinária? Envie uma mensagem explicando a necessidade do seu pet para avaliarmos a melhor forma de atendimento.',
-  },
-
   brownie: {
-    title: 'Brownies & Doces Artesanais',
+    title: 'Brownies Artesanais',
     subtitle:
       'Brownies com casquinha crocante, interior macio e intenso sabor de chocolate, preparados sob encomenda com ingredientes selecionados.',
     badge: 'Confeitaria Artesanal',
@@ -150,75 +90,10 @@ export const portfolioConfig: PortfolioConfig = {
     ],
   },
 
-  skills: [
-    {
-      category: 'Medicina Veterinária',
-      accent: 'teal',
-      items: [
-        'Saúde Preventiva e Biossegurança',
-        'Manejo Humanizado (Cães e Gatos)',
-        'Acompanhamento Pós-Operatório',
-        'Orientação Clara a Tutores',
-        'Ética e Responsabilidade Técnica',
-      ],
-    },
-    {
-      category: 'Confeitaria & Produção',
-      accent: 'amber',
-      items: [
-        'Brownies Artesanais de Alta Qualidade',
-        'Boas Práticas de Manipulação e Higiene',
-        'Padronização de Receitas e Embalagens',
-        'Planejamento de Encomendas e Eventos',
-        'Controle de Qualidade dos Ingredientes',
-      ],
-    },
-    {
-      category: 'Atendimento & Gestão',
-      accent: 'slate',
-      items: [
-        'Comunicação Ágil e Transparente',
-        'Pontualidade em Agendamentos e Entregas',
-        'Organização de Pedidos e Orçamentos',
-        'Foco na Experiência do Cliente',
-        'Privacidade e Cuidado com Dados (LGPD)',
-      ],
-    },
-  ],
-
-  experiences: [
-    {
-      id: 'exp-vet',
-      role: 'Atuação Profissional em Medicina Veterinária',
-      organization: 'Serviços Autônomos & Vivência Clínica',
-      period: 'Atuação Contínua',
-      area: 'vet',
-      description:
-        'Dedicação ao cuidado preventivo, bem-estar de pequenos animais e suporte próximo aos tutores em rotinas de saúde e recuperação.',
-      achievements: [
-        'Atendimento focado em reduzir o estresse animal e gerar segurança aos tutores.',
-        'Acompanhamento estruturado de orientações preventivas e cuidados domiciliares.',
-      ],
-    },
-    {
-      id: 'exp-brownie',
-      role: 'Empreendedora & Confeiteira Artesanal',
-      organization: 'Produção Própria de Brownies e Doces',
-      period: 'Atuação Contínua',
-      area: 'brownie',
-      description:
-        'Gestão completa da produção artesanal, seleção de insumos, atendimento ao cliente e logística de entregas sob encomenda.',
-      achievements: [
-        'Desenvolvimento de cardápio versátil para consumo diário, presentes e eventos.',
-        'Alto índice de recompra graças à padronização de sabor, textura e pontualidade.',
-      ],
-    },
-  ],
-
   contact: {
     whatsappNumber: WHATSAPP_NUMBER,
     defaultWhatsappMessage:
-      'Olá Linandra! Acessei seu portfólio digital e gostaria de mais informações sobre seus serviços.',
+      'Olá Linandra! Gostaria de fazer uma encomenda de brownies.',
     email: CONTACT_EMAIL,
     instagramUrl: INSTAGRAM_URL,
     responseTime: 'Resposta rápida em horário comercial',

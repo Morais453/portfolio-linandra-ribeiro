@@ -7,7 +7,7 @@ export const Contact: React.FC = () => {
   const { contact } = portfolioConfig;
 
   const [name, setName] = useState('');
-  const [service, setService] = useState('Medicina Veterinária');
+  const [service, setService] = useState('Brownie Tradicional');
   const [message, setMessage] = useState('');
   const [honeypot, setHoneypot] = useState('');
   const [error, setError] = useState<string | null>(null);
@@ -55,8 +55,7 @@ export const Contact: React.FC = () => {
               Vamos conversar?
             </h2>
             <p className="mt-3 text-base leading-relaxed text-slate-600">
-              O canal mais rápido para agendar um atendimento veterinário ou fazer sua encomenda de
-              brownies é o WhatsApp.
+              O canal mais rápido para tirar dúvidas e fazer sua encomenda de brownies é o WhatsApp.
             </p>
 
             <div className="mt-6 space-y-3">
@@ -166,8 +165,9 @@ export const Contact: React.FC = () => {
                     onChange={(e) => setService(e.target.value)}
                     className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-600/20"
                   >
-                    <option value="Medicina Veterinária">Medicina Veterinária</option>
-                    <option value="Brownies & Doces Artesanais">Brownies &amp; Doces Artesanais</option>
+                    <option value="Brownie Tradicional">Brownie Tradicional</option>
+                    <option value="Brownie Recheado">Brownie Recheado</option>
+                    <option value="Caixa Presenteável">Caixa Presenteável</option>
                     <option value="Encomenda para Evento">Encomenda para Evento</option>
                     <option value="Outro Assunto">Outro Assunto</option>
                   </select>

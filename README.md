@@ -1,6 +1,6 @@
 # Portfólio Profissional — Linandra Ribeiro
 
-Portfólio digital moderno, responsivo e seguro para divulgação de serviços autônomos em **Medicina Veterinária** e **Brownies & Doces Artesanais**.
+Catálogo digital moderno, responsivo e seguro para divulgação e encomendas de **Brownies Artesanais**.
 
 ## Tecnologias Utilizadas
 - **React 18** + **TypeScript**
@@ -52,7 +52,7 @@ Portfólio digital moderno, responsivo e seguro para divulgação de serviços a
 
 Toda a manutenção fica centralizada em **`src/config/portfolio.ts`**:
 - **Foto profissional:** coloque a imagem na pasta `public/` (ex.: `public/linandra.jpg`) e defina `photoUrl: '/linandra.jpg'`.
-- **Serviços de Veterinária e Sabores de Brownie:** edite os arrays `vet.services` e `brownie.products`.
+- **Sabores e opções de Brownie:** edite o array `brownie.products`.
 - **Disponibilidade, região e entregas:** edite `brownie.availability`, `brownie.serviceArea` e `brownie.deliveryModes`.
 - **Número de WhatsApp:** altere apenas a variável `VITE_WHATSAPP_NUMBER` no painel da Vercel (e faça um redeploy).
 

@@ -6,9 +6,7 @@ import { buildSafeWhatsAppUrl } from '../utils/security';
 const navLinks = [
   { label: 'Início', href: '#inicio' },
   { label: 'Sobre', href: '#sobre' },
-  { label: 'Serviços', href: '#servicos' },
-  { label: 'Habilidades', href: '#habilidades' },
-  { label: 'Experiência', href: '#experiencia' },
+  { label: 'Cardápio', href: '#brownies' },
   { label: 'Contato', href: '#contato' },
 ];
 
@@ -37,7 +35,7 @@ export const Navbar: React.FC = () => {
               {portfolioConfig.profile.name}
             </span>
             <span className="block text-[11px] font-medium text-slate-500">
-              Vet &amp; Confeitaria Artesanal
+              Brownies Artesanais
             </span>
           </div>
         </a>

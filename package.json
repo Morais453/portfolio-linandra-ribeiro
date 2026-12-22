@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Portfólio profissional de prestação de serviços de Linandra Ribeiro - Medicina Veterinária e Brownies Artesanais",
+  "description": "Loja e catálogo de brownies artesanais da Linandra Ribeiro",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",

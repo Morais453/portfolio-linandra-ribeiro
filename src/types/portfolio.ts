@@ -1,5 +1,3 @@
-export type ServiceCategory = 'all' | 'vet' | 'brownie';
-
 export interface ProfileConfig {
   name: string;
   initials: string;
@@ -12,24 +10,6 @@ export interface ProfileConfig {
     label: string;
     value: string;
   }[];
-}
-
-export interface VetServiceItem {
-  id: string;
-  title: string;
-  description: string;
-  tags: string[];
-  whatsappMessage: string;
-}
-
-export interface VetSectionConfig {
-  title: string;
-  subtitle: string;
-  badge: string;
-  competencies: string[];
-  technologies: string[];
-  services: VetServiceItem[];
-  customServiceNote: string;
 }
 
 export interface BrownieProductItem {
@@ -54,22 +34,6 @@ export interface BrownieSectionConfig {
   products: BrownieProductItem[];
 }
 
-export interface SkillGroup {
-  category: string;
-  accent: 'teal' | 'amber' | 'slate';
-  items: string[];
-}
-
-export interface ExperienceItem {
-  id: string;
-  role: string;
-  organization: string;
-  period: string;
-  area: 'vet' | 'brownie';
-  description: string;
-  achievements: string[];
-}
-
 export interface ContactConfig {
   whatsappNumber: string;
   defaultWhatsappMessage: string;
@@ -81,9 +45,6 @@ export interface ContactConfig {
 
 export interface PortfolioConfig {
   profile: ProfileConfig;
-  vet: VetSectionConfig;
   brownie: BrownieSectionConfig;
-  skills: SkillGroup[];
-  experiences: ExperienceItem[];
   contact: ContactConfig;
 }
