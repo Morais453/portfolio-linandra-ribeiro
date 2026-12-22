@@ -15,6 +15,7 @@ export interface ProfileConfig {
 export interface BrownieProductItem {
   id: string;
   title: string;
+  imageUrl: string;
   description: string;
   options: string[];
   whatsappMessage: string;

@@ -63,6 +63,7 @@ export const portfolioConfig: PortfolioConfig = {
       {
         id: 'brownie-tradicional',
         title: 'Brownie Tradicional & Recheados',
+        imageUrl: '/terte.jpeg',
         description:
           'Massa artesanal úmida com chocolate nobre, disponível na versão tradicional ou com coberturas e recheios cremosos.',
         options: ['Tradicional', 'Ninho com Nutella', 'Brigadeiro Gourmet', 'Doce de Leite'],
@@ -72,6 +73,7 @@ export const portfolioConfig: PortfolioConfig = {
       {
         id: 'brownie-kits',
         title: 'Caixas Presenteáveis & Kits',
+        imageUrl: '/brownies/caixa-presenteavel.jpg',
         description:
           'Kits montados com acabamento delicado, perfeitos para aniversários, datas comemorativas, agradecimentos ou mimos especiais.',
         options: ['Caixa com 4 unidades', 'Caixa com 6 unidades', 'Kit Degustação', 'Personalizado'],
@@ -81,6 +83,7 @@ export const portfolioConfig: PortfolioConfig = {
       {
         id: 'brownie-eventos',
         title: 'Mini Brownies & Doces para Eventos',
+        imageUrl: '/brownies/mini-brownies-eventos.jpg',
         description:
           'Porções padronizadas e embaladas individualmente para festas, coffee breaks, formaturas e lembranças corporativas.',
         options: ['Mini Brownies', 'Embalagem Individual', 'Pedidos em Quantidade'],

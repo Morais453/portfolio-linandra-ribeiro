@@ -27,9 +27,11 @@ export const Navbar: React.FC = () => {
           className="flex items-center gap-2.5 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:ring-offset-2 rounded-lg"
           aria-label={`Voltar ao início - ${portfolioConfig.profile.name}`}
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-teal-700 text-sm font-bold text-white shadow-sm">
-            {portfolioConfig.profile.initials}
-          </span>
+          <img
+            src="/Logo.png"
+            alt="Logo Linandra Ribeiro"
+            className="h-9 w-9 rounded-lg object-contain"
+          />
           <div className="leading-tight">
             <span className="block text-sm font-bold text-slate-900">
               {portfolioConfig.profile.name}

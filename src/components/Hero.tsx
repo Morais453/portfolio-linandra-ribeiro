@@ -79,10 +79,13 @@ export const Hero: React.FC = () => {
                   />
                 ) : (
                   <div
-                    className="flex h-28 w-28 items-center justify-center rounded-full bg-gradient-to-br from-teal-700 to-teal-900 text-3xl font-extrabold text-white ring-4 ring-teal-50 shadow-md"
-                    aria-hidden="true"
+                    className="flex h-28 w-28 items-center justify-center rounded-2xl bg-white p-2 ring-4 ring-amber-50 shadow-md"
                   >
-                    {profile.initials}
+                    <img
+                      src="/Logo.png"
+                      alt="Logo Linandra Ribeiro"
+                      className="h-full w-full object-contain"
+                    />
                   </div>
                 )}
 

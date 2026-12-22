@@ -38,6 +38,20 @@ export const Services: React.FC = () => {
                 className="flex flex-col justify-between rounded-2xl border border-slate-200/80 bg-amber-50/20 p-5 transition-all hover:border-amber-300 hover:bg-white hover:shadow-sm"
               >
                 <div>
+                  <div className="relative mb-4 aspect-[4/3] overflow-hidden rounded-xl bg-amber-100">
+                    <div className="flex h-full items-center justify-center text-sm font-medium text-amber-800">
+                      Foto do produto
+                    </div>
+                    <img
+                      src={product.imageUrl}
+                      alt={product.title}
+                      loading="lazy"
+                      onError={(event) => {
+                        event.currentTarget.style.display = 'none';
+                      }}
+                      className="absolute inset-0 h-full w-full object-cover"
+                    />
+                  </div>
                   <h4 className="text-base font-bold text-slate-900">{product.title}</h4>
                   <p className="mt-2 text-sm leading-relaxed text-slate-600">
                     {product.description}

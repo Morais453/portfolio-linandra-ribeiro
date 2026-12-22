@@ -52,6 +52,7 @@ Catálogo digital moderno, responsivo e seguro para divulgação e encomendas de
 
 Toda a manutenção fica centralizada em **`src/config/portfolio.ts`**:
 - **Foto profissional:** coloque a imagem na pasta `public/` (ex.: `public/linandra.jpg`) e defina `photoUrl: '/linandra.jpg'`.
+- **Fotos dos produtos:** coloque as imagens em `public/brownies/` com os nomes `brownie-tradicional.jpg`, `caixa-presenteavel.jpg` e `mini-brownies-eventos.jpg`. Cada caminho pode ser ajustado em `imageUrl` no produto correspondente em `src/config/portfolio.ts`.
 - **Sabores e opções de Brownie:** edite o array `brownie.products`.
 - **Disponibilidade, região e entregas:** edite `brownie.availability`, `brownie.serviceArea` e `brownie.deliveryModes`.
 - **Número de WhatsApp:** altere apenas a variável `VITE_WHATSAPP_NUMBER` no painel da Vercel (e faça um redeploy).
